@@ -1,20 +1,20 @@
 {
-  "name": "tellabot",
-  "package": "tellabot",
-  "version": "1.0.0",
-  "title": "مكتبة tellabot — مكتبة tellabot للغة APL للغة APL",
-  "description": "مكتبة tellabot للغة APL. كلمات عربية للغة APL تلف حزمة tellabot.",
-  "entry": "tellabot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tellabot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tellabot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tellabot"
+ "name": "tellabot",
+ "package": "tellabot",
+ "version": "1.0.0",
+ "title": "مكتبة tellabot للغة APL",
+ "description": "مكتبة tellabot للغة APL. كلمات عربية للغة APL تلف حزمة tellabot.",
+ "entry": "tellabot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tellabot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tellabot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tellabot"
 }
