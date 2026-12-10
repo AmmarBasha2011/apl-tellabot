@@ -3,7 +3,7 @@
  "package": "tellabot",
  "version": "1.0.0",
  "title": "مكتبة tellabot للغة APL",
- "description": "مكتبة tellabot للغة APL. كلمات عربية للغة APL تلف حزمة tellabot.",
+ "description": "توليد بُنى بوتات تيليجرام جاهزة بأسماء عربية: الواجهة والقاعدة.",
  "entry": "tellabot_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
